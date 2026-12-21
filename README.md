@@ -1,0 +1,1 @@
+# Uitfaseren-Exchange-2019-On-Premise-Interne-SMTP-Relay-met-behoud-van-Entra-Connect-
