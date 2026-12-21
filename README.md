@@ -1,5 +1,7 @@
 # Uitfaseren Exchange 2019 On-Premise & Interne SMTP Relay (met behoud van Entra Connect)
 
+![Exchange-2019-uitfaseren_plan Banner](Exchange-2019-uitfaseren_plan.png)
+
 Dit document beschrijft het volledige, gefaseerde stappenplan om:
 1. Alle interne ongeauthenticeerde SMTP-relay (poort 25) weg te migreren van Exchange 2019 naar Exchange Online (bij voorkeur via een interne relay-gateway of rechtstreeks waar passend).
 2. De laatste on-premise Exchange 2019-server definitief uit te zetten volgens Microsofts officiële **Management Tools-only** methode.
